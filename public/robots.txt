@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Replace with your live URL after deploying to Vercel:
+# Sitemap: https://YOUR-DOMAIN.vercel.app/sitemap.xml
